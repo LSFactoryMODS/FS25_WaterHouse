@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="95">
+    <author>LSFactoryMODS</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>Water House</en>
+        <de>Wasserhaus</de>
+        <fr>Maison De L'Eau</fr>
+    </title>
+    <description>
+        <en>
+            <![CDATA[The Water House offers a practical way to collect water for your agricultural needs. 
+Whether you need to supply water to your animals or irrigate your fields, you can collect water here at any time. 
+Simply drive your water tanker or trailer to the Water House, fill it up, and get back to work.
+Features:
+
+Free water refill station
+
+Category: Containers
+Price: 11000 $
+Daily upkeep: 5$ /day
+]]>
+        </en>
+        <de>
+            <![CDATA[Das Wasserhaus bietet eine praktische Möglichkeit, Wasser für deine landwirtschaftlichen Bedürfnisse zu beziehen. 
+Egal, ob du deine Tiere versorgen oder Felder bewässern möchtest – hier kannst du jederzeit Wasser holen. 
+Einfach mit deinem Wassertank oder Anhänger an das Wasserhaus fahren, das Wasser auffüllen und weiterarbeiten.
+Funktionen:
+
+ kostenlose Wasserentnahmestelle 
+
+Kategorie: Container
+Preis: 11000
+Täglicher Unterhalt: 5€ / Tag
+]]>
+        </de>
+    </description>
+    <iconFilename>icon_WaterHouse.dds</iconFilename>
+    <multiplayer supported="true" />
+    <storeItems>
+        <storeItem xmlFilename="waterHouse.xml"/>
+    </storeItems>
+  <l10n>
+    <text name="function_waterHouse">
+        <en>The Water House offers a practical way to collect water for your agricultural needs. </en>
+        <de>Das Wasserhaus bietet eine praktische Möglichkeit, Wasser für deine landwirtschaftlichen Bedürfnisse zu beziehen.</de>
+        <fr>La Maison de l'Eau offre une solution pratique pour collecter de l'eau pour vos besoins agricoles.</fr>
+    </text>
+    <text name="WH">
+        <en>Water House</en>
+        <de>Wasserhaus</de>
+        <fr>Maison de l'Eau</fr>
+    </text>
+</l10n>
+</modDesc>
